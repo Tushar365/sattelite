@@ -1,0 +1,23 @@
+# Satellite Tracking Scripts Requirements
+
+# Core satellite tracking libraries
+skyfield>=1.53
+ephem>=4.2
+
+# HTTP requests for downloading TLE data
+requests>=2.32.3
+
+# Data processing and visualization
+numpy>=1.24.0
+matplotlib>=3.8.0
+pandas>=2.0.0
+plotly
+
+# Web interface
+streamlit>=1.28.0
+
+# SatNOGS client (optional - for when you have SDR hardware)
+# satnogsclient>=0.9.1
+
+# Environment variable management
+python-dotenv>=1.0.0
